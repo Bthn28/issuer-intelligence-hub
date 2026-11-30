@@ -1,0 +1,11 @@
+duckdb>=1.0
+pandas>=2.1
+pyarrow>=14
+numpy>=1.26
+streamlit>=1.50
+plotly>=5.20
+jinja2>=3.1
+openai>=1.30        # any OpenAI-compatible endpoint (OpenAI, Azure, JAIF, ...)
+anthropic>=0.40
+xhtml2pdf>=0.2.15   # pure-python HTML -> PDF (works on Windows)
+pytest>=8.0

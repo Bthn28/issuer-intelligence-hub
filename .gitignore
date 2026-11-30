@@ -1,0 +1,31 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Data never goes into git (Deutsche Börse data, not for redistribution)
+data/
+Data/
+*.parquet
+*.csv.gz
+*.tgz
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local runtime data (LLM cache)
+.cache/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.streamlit/secrets.toml
+
+# offline snapshot (web/snapshot.py) contains processed data
+Issuer-Intelligence-Hub*.html
