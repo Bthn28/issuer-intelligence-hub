@@ -126,7 +126,6 @@ Built by Team 09 at Futury Build Days #4.
 - **Oğuzhan Özdemir** ([@Bthn28](https://github.com/Bthn28)): tech lead, data pipeline
 - [@alpercakiroglu05-arch](https://github.com/alpercakiroglu05-arch): web front end
 - [@ydnka](https://github.com/ydnka): engine, peer groups, market intelligence layer
-- and the rest of the team on research and the pitch
 
 Thanks to Deutsche Börse Group for the challenge and the data, to JUPITER AI Factory for the language models, and to
 Futury for the event.
